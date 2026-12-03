@@ -19,5 +19,5 @@ pyflakes==2.1.1
 python-magic==0.4.22
 pytz==2019.3
 requests==2.25.1
-sqlparse==0.3.0
+sqlparse==0.6.0
 urllib3==1.26.5
