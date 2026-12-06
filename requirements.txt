@@ -9,7 +9,7 @@ django-tinymce==2.8.0
 django-upload-validator==1.1.5
 entrypoints==0.3
 flake8==3.7.9
-idna==2.10
+idna==3.15
 inflect==5.0.2
 MarkupSafe==1.1.1
 mccabe==0.6.1
